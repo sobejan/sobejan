@@ -1,0 +1,54 @@
+# Hey, I'm Sobejan 👋
+
+I'm an IT Security student in Toronto who likes building things, breaking them (on purpose), and then writing down how to fix them. I'm also a DJ, which turns out to be great training for staying calm when something breaks live in front of 1,000 people.
+
+## What I do
+
+- **Studying** Networking & IT Security at [Ontario Tech University](https://ontariotechu.ca) (Class of 2028)
+- **Running** a self-hosted homelab: Ubuntu, Docker, RAID, Pi-hole, Tailscale, and nightly backups
+- **Building** [Debuo](https://sobejan.com), a full-stack platform for scheduling Instagram trial reels
+- **Helping** run the infrastructure for [NetSoc](https://netsoc.ca), the university's networking & security society. I'm Deputy Exec of Information & Technology
+- **DJing & running tech** for events through 3D Sound & Entertainment (DJ Clickz)
+
+## What I'm working toward
+
+- 🎯 Landing a **Summer 2027 co-op or internship in network and IT security**
+- 📜 Cisco **CCNA** (July 2027)
+- 🔐 Getting better at defense: hardening, monitoring, threat modeling, and least privilege
+- 🏁 Helping run capture-the-flag events like TacOps
+
+## Things I've built
+
+| Project | What it is |
+|---|---|
+| [**homelab**](https://github.com/sobejan/homelab) | Single-node home server reachable only over Tailscale and my LAN. Pi-hole, Immich, Uptime Kuma + ntfy, Scrutiny, Komodo. Documented with a threat model, backup/restore notes, and design decisions |
+| **Debuo** | React 19 + TanStack Start + PostgreSQL app that uses the Meta Graph API (OAuth, multi-account token refresh) to publish scheduled reels. Row-level security, hashed API keys, a scoped REST API with an OpenAPI 3.1 spec, and resumable chunked uploads |
+| [**portfolio-page**](https://github.com/sobejan/portfolio-page) | My personal site, at [sobejan.com](https://sobejan.com) |
+| [**3dsoundwebsite**](https://github.com/sobejan/3dsoundwebsite) | Site for my DJ and event business |
+| [**clickzwebsite**](https://github.com/sobejan/clickzwebsite) | Site for DJ Clickz |
+
+## Toolbox
+
+![Linux](https://img.shields.io/badge/Ubuntu%20%2F%20Linux-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+**Also:** SSH · TCP/IP · RAID · SMB · Pi-hole · Cisco Packet Tracer · OAuth 2.0 · REST APIs · SSO / Vault / Nextcloud
+
+## How I like to help
+
+- Explaining networking and security stuff in plain English (I speak English, Tamil, and some French)
+- Documenting homelab setups so the next person doesn't have to reverse-engineer them
+- Helping new members find their feet in clubs and CTFs
+
+If you're working on something in this space, or just want to nerd out about homelabs, say hi.
+
+## Find me
+
+[🌐 sobejan.com](https://sobejan.com) · [💼 LinkedIn](https://linkedin.com/in/sobejan) · [✉️ info@sobejan.com](mailto:info@sobejan.com)
