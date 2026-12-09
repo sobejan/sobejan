@@ -51,4 +51,4 @@ If you're working on something in this space, or just want to nerd out about hom
 
 ## Find me
 
-[🌐 sobejan.com](https://sobejan.com) · [💼 LinkedIn](https://linkedin.com/in/sobejan) · [✉️ info@sobejan.com](mailto:info@sobejan.com)
+[🌐 sobejan.com](https://sobejan.com) · [💼 LinkedIn](https://linkedin.com/in/sobejan) · [✉️ hello@sobejan.com](mailto:hello@sobejan.com)
