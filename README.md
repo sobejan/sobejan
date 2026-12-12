@@ -45,45 +45,7 @@ Projects marked private live in private repos, so there's no link to the code.
 
 ## Resume
 
-Seeking a Summer 2027 co-op or internship in network and IT security.
-
-### Education
-
-**Ontario Tech University**, Oshawa, Ontario<br>
-Bachelor of Information Technology in Networking and Information Technology Security (Class of 2028)
-
-- **Relevant coursework:** Computer Security, Intro to Programming, Advanced Networking, Law and Ethics of IT
-- **Certifications:** Cisco CCNA (expected July 2027)
-
-### Experience
-
-**DJ & Technical Lead**, 3D Sound & Entertainment - DJ Clickz · Toronto, Ontario · Jul 2023 – Present
-
-- Consult with clients across Canada, the United States, the United Kingdom, Norway, and France, recommend entertainment and audiovisual setups, and manage communication from first inquiry through post-event follow-up
-- Plan event timelines, music, and technical requirements, and run professional audio, lighting, and wireless equipment for audiences of 1,000+, fixing issues in real time
-
-**Deputy Executive, Information and Technology**, NetSoc (Ontario Tech University Networking and Security Society) · Oshawa, Ontario · Oct 2026 – Present
-
-- Maintain club infrastructure including SSO, Vault, Nextcloud, wiki, a link shortener, and Docker services, and handle Cloudflare tunnel (cloudflared) updates
-- Support exec onboarding by provisioning roles, Cloudflare access, email, SSO and Vault accounts, and follow access logging for shared accounts
-- Organize events like TacOps, NetSoc's annual capture-the-flag cybersecurity event for university teams
-
-**Call Centre Representative (contract, part-time)**, KGS Research · Toronto, Ontario (Remote) · Dec 2025 – May 2026
-
-- Conducted outbound calls for market-research studies, explaining participation requirements and building rapport with diverse respondents
-- Handled questions and objections professionally, followed standards, and recorded responses in a remote environment
-
-**Laser Tag Facilitator**, Laser Combat GTA · Whitchurch-Stouffville, Ontario · Sep 2024 – Dec 2024
-
-- Welcomed and supported 100+ participants weekly by explaining activities, answering questions, and coordinating games
-- Diagnosed equipment and connectivity problems and resolved them quickly to keep things running
-
-### Skills
-
-- **Technical:** Ubuntu/Linux, Docker, RAID, SMB, Tailscale, SSH, TCP/IP, Cisco Packet Tracer, Pi-hole, PostgreSQL, OAuth 2.0, REST APIs, Cloudflare, WordPress, React, Adobe
-- **Programming:** Java, Python
-- **Languages:** Fluent in English and Tamil; working proficiency in French
-- **People:** Relationship building, objection handling, product recommendations, public speaking, teamwork
+Recruiters: [📄 download my resume (PDF)](https://github.com/sobejan/sobejan/raw/main/Sobejan_Srikanthan_Resume.pdf)
 
 ## How I like to help
 
