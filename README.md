@@ -25,7 +25,7 @@ I'm an IT Security student in Toronto who likes building things, breaking them (
 | [**portfolio-page**](https://github.com/sobejan/portfolio-page) | My personal site, at [sobejan.com](https://sobejan.com) |
 | **Debuo** (private) | Self-directed project. React 19 + TanStack Start + PostgreSQL app that uses the Meta Graph API (OAuth, multi-account token refresh) to publish scheduled reels. Row-level security, hashed API keys, a scoped REST API with an OpenAPI 3.1 spec, and resumable chunked uploads |
 | **3dsoundwebsite** (private) | Site for my DJ and event business |
-| **clickzwebsite** (private) | Site for DJ Clickz |
+| **djclickz-site** (private) | Site for DJ Clickz |
 
 Projects marked private live in private repos, so there's no link to the code.
 
